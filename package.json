@@ -1,0 +1,19 @@
+{
+  "name": "fusion-starter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter fusion-starter-server dev & pnpm --filter fusion-starter-client dev",
+    "build": "pnpm --filter fusion-starter-client build && pnpm --filter fusion-starter-server build",
+    "start": "pnpm --filter fusion-starter-server start",
+    "typecheck": "pnpm --filter ./... run typecheck",
+    "test": "pnpm --filter ./... run test"
+  },
+  "devDependencies": {
+    "pnpm": "^9.0.0"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ]
+}
